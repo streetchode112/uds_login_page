@@ -1,0 +1,77 @@
+:root {
+  --uds-green: #0b6b3a;
+  --uds-green-dark: #064d29;
+  --uds-white: #ffffff;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(
+    var(--uds-green),
+    var(--uds-white)
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Login card */
+.login-container {
+  background: var(--uds-white);
+  padding: 30px;
+  width: 320px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.logo {
+  width: 90px;
+  margin-bottom: 15px;
+}
+
+h2 {
+  color: var(--uds-green);
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--uds-green);
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  background: var(--uds-green);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--uds-green-dark);
+}
+
+.footer-text {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #555;
+}
